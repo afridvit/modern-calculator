@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="calculator" aria-label="Calculator">
+      <header class="calc-header">
+        <div class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <h1 class="brand-title">Calc</h1>
+        </div>
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+          title="Toggle dark/light theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-label">Dark</span>
+        </button>
+      </header>
+
+      <div class="display" id="display-container" aria-live="polite">
+        <div class="expression" id="expression" aria-label="Current expression"></div>
+        <output class="result" id="result" for="expression">0</output>
+      </div>
+
+      <div class="keypad" role="group" aria-label="Calculator buttons">
+        <button type="button" class="btn btn-utility" data-action="clear" aria-label="All Clear">AC</button>
+        <button type="button" class="btn btn-utility" data-action="backspace" aria-label="Backspace">⌫</button>
+        <button type="button" class="btn btn-utility" data-action="percent" aria-label="Percent">%</button>
+        <button type="button" class="btn btn-operator" data-operator="/" aria-label="Divide">÷</button>
+
+        <button type="button" class="btn btn-digit" data-digit="7">7</button>
+        <button type="button" class="btn btn-digit" data-digit="8">8</button>
+        <button type="button" class="btn btn-digit" data-digit="9">9</button>
+        <button type="button" class="btn btn-operator" data-operator="*" aria-label="Multiply">×</button>
+
+        <button type="button" class="btn btn-digit" data-digit="4">4</button>
+        <button type="button" class="btn btn-digit" data-digit="5">5</button>
+        <button type="button" class="btn btn-digit" data-digit="6">6</button>
+        <button type="button" class="btn btn-operator" data-operator="-" aria-label="Subtract">−</button>
+
+        <button type="button" class="btn btn-digit" data-digit="1">1</button>
+        <button type="button" class="btn btn-digit" data-digit="2">2</button>
+        <button type="button" class="btn btn-digit" data-digit="3">3</button>
+        <button type="button" class="btn btn-operator" data-operator="+" aria-label="Add">+</button>
+
+        <button type="button" class="btn btn-digit" data-action="negate" aria-label="Toggle sign">±</button>
+        <button type="button" class="btn btn-digit" data-digit="0">0</button>
+        <button type="button" class="btn btn-digit" data-action="decimal" aria-label="Decimal point">.</button>
+        <button type="button" class="btn btn-equals" data-action="equals" aria-label="Equals">=</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
